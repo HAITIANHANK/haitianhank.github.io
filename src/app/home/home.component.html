@@ -1,0 +1,57 @@
+<div class="flex-column container">
+  <div class="flex-row homeHeaderContainer">
+    <div class="bannerContainer">
+      <img class="bannerImg" src="images/home-page-background.jpg" alt="massage">
+      <div class="bannerGradient"></div>
+    </div>
+    <div class="flex-column welcomeContainer">
+      <p class="welcomeText">Welcome to Comfort Massage Therapy of Omaha</p>
+      <div class="divider"></div>
+      <p class="sectionSubheader">Come find relaxation, rejuvenation, and restoration.</p>
+      <p class="sectionSubText">We offer an array of treatments from Swedish massage, hot stone massage, and Tui Na.</p>
+      <button class="cmoBtn" (click)="_onServiceOptionClick()">Book an Appointment Now</button>
+    </div>
+  </div>
+
+  <div class="flex-row businessInfoContainer">
+    <div class="flex-column businessInfo">
+      <p class="sectionSubheader inverse">Come visit us</p>
+      <p class="sectionSubText inverse">Appointments available everyday from 10am until 9pm</p>
+      <p class="sectionSubText inverse">
+        2506 N 72nd St<br/>
+        Ste 2507<br/>
+        Omaha, NE 68134
+      </p>
+
+      <p class="sectionSubText inverse">Contact us: 402-885-3297</p>
+    </div>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2998.2233684842936!2d-96.02697512334052!3d41.28224287131351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87938d7cff9f5c3d%3A0x8fe65011bf2f29d3!2sComfort%20Massage%20Therapy%20of%20Omaha!5e0!3m2!1sen!2sus!4v1754543590574!5m2!1sen!2sus"
+            class="googleMap"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <div class="flex-column serviceSection">
+    <p class="sectionSubheader">Services</p>
+
+    <p class="sectionSubText">Your Wellness Starts Here</p>
+    <p class="servicesSubText">
+      Whether you are dealing with daily stress, physical discomfort, or simply looking to relax and recharge, we are
+      here to support your journey to better health.<br/>
+      Book your appointment today and begin your path to comfort, balance, and vitality.
+    </p>
+
+
+    <div class="flex-row serviceOptions">
+      @for (service of _svcImgsWithCaption; track service.caption) {
+        <div class="flex-column serviceOption" (click)="_onServiceOptionClick()">
+          <img class="serviceImg" [src]="service.src" [alt]="service.caption"/>
+          <p class="serviceCaption sectionSubText">{{service.caption}}</p>
+        </div>
+      }
+    </div>
+  </div>
+</div>
+

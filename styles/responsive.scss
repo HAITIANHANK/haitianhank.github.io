@@ -1,0 +1,140 @@
+//#region responsive
+
+$widthBreakpoints: (
+  xs: 480px,
+  sm: 768px,
+  md: 992px,
+  lg: 1200px,
+  xl: 1921px
+);
+
+$xsViewMin: map-get($widthBreakpoints, 'xs');
+$xxsViewMax: $xsViewMin - 1;
+
+$smViewMin: map-get($widthBreakpoints, 'sm');
+$xsViewMax: $smViewMin - 1;
+
+$mdViewMin: map-get($widthBreakpoints, 'md');
+$smViewMax: $mdViewMin - 1;
+
+$lgViewMin: map-get($widthBreakpoints, 'lg');
+$mdViewMax: $lgViewMin - 1;
+
+$xlViewMin: map-get($widthBreakpoints, 'xl');
+$lgViewMax: $xlViewMin - 1;
+
+// XXS View - everything smaller than 480px
+@mixin xxsView {
+  @media (max-width: $xxsViewMax) {
+    @content;
+  }
+}
+
+// XS View - everything smaller than 768px
+@mixin xsView {
+  @media (max-width: $xsViewMax) {
+    @content;
+  }
+}
+
+// everything 480px or larger
+@mixin xsViewMin {
+  @media (min-width: $xsViewMin) {
+    @content;
+  }
+}
+
+// everything between 480px and 767px
+@mixin xsViewExclusive {
+  @media (min-width: $xsViewMin) and (max-width: $xsViewMax) {
+    @content;
+  }
+}
+
+
+// Sm View - everything smaller than 768px
+@mixin smView {
+  @media (max-width: $smViewMax) {
+    @content;
+  }
+}
+
+// everything 768px and larger
+@mixin smViewMin {
+  @media (min-width: $smViewMin) {
+    @content;
+  }
+}
+
+// everything between 768px and 991px
+@mixin smViewExclusive {
+  @media (min-width: $smViewMin) and (max-width: $smViewMax) {
+    @content;
+  }
+}
+
+
+// Md View - everything smaller than 1199px
+@mixin mdView {
+  @media (max-width: $mdViewMax) {
+    @content;
+  }
+}
+
+// everything 992px and larger
+@mixin mdViewMin {
+  @media (min-width: $mdViewMin) {
+    @content;
+  }
+}
+
+// Everything between 992px and 1199px
+@mixin mdViewExclusive {
+  @media (min-width: $mdViewMin) and (max-width: $mdViewMax) {
+    @content;
+  }
+}
+
+// everything 1200px and smaller
+@mixin lgView {
+  @media (max-width: $lgViewMax) {
+    @content;
+  }
+}
+
+// everything 1200px and larger
+@mixin lgViewMin {
+  @media (min-width: $lgViewMin) {
+    @content;
+  }
+}
+
+// Everything between 1200px and 1399px
+@mixin lgViewExclusive {
+  @media (min-width: $lgViewMin) and (max-width: $lgViewMax) {
+    @content;
+  }
+}
+
+// Everything 1400px and larger
+@mixin xlView {
+  @media (min-width: $xlViewMin) {
+    @content;
+  }
+}
+
+
+@mixin smVerticalView {
+  @media (max-height: 800px) {
+    @content;
+  }
+}
+
+
+@mixin xsVerticalView {
+  @media (max-height: 500px) {
+    @content;
+  }
+}
+
+//#endregion

@@ -1,0 +1,49 @@
+.container {
+  justify-content: space-between;
+  position: relative;
+  align-items: center;
+  padding: 1rem;
+  background: #fff;
+}
+
+.directions {
+  font-weight: 500;
+  color: #073874;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 2rem;
+}
+
+.header {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  font-size: 2rem;
+  text-align: center;
+  color: #073874;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.buttonContainer {
+  gap: 1rem;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.navItem {
+  font-weight: 500;
+  font-size: 2rem;
+  color: #073874;
+  margin: 0;
+  padding: .7rem 1.5rem;
+  cursor: pointer;
+
+  &:hover {
+    background: rgba(#eff1f5, .7);
+    border-radius: .7rem;
+    overflow: hidden;
+  }
+}

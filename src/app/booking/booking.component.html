@@ -1,0 +1,91 @@
+<div class="flex-column container">
+
+  <div class="flex-column headerAndDisclaimerContainer">
+    <p class="servicesHeader">Available Services</p>
+    <p class="servicesDisclaimer">
+      Online booking availability may not always display all availability.<br/>
+      If you would like to double check available appointments, please call (402) XXX-XXXX
+    </p>
+  </div>
+
+  <div class="flex-row serviceAndPricingContainer" (click)="_onNavToBooking()">
+    <div class="flex-column serviceContainer">
+      <p class="serviceName">Standard Massage</p>
+      <p class="serviceSubname">Swedish Massage, Deep Tissue, Hot Stone, Shiatsu, Sports</p>
+
+      <div class="flex-row pricesContainer">
+        @for (price of _bookingPrices; track price.duration) {
+          <div class="flex-row priceContainer">
+            <p class="durationContainer">
+              {{ price.duration }} Mins
+            </p>
+            <p class="priceDivider">|</p>
+            <p class="priceText">${{price.price}}</p>
+          </div>
+        }
+      </div>
+    </div>
+    <!--  TODO Should this instead appear when you hover an option? Not be a button?-->
+    <button class="cmoBtn bookNowBtn">Book Now</button>
+  </div>
+
+  @for (specialtyOption of _specialtyOptions; track specialtyOption.name) {
+    <div class="flex-row serviceAndPricingContainer" (click)="_onNavToBooking()">
+      <div class="flex-column serviceContainer">
+        <p class="serviceName">{{specialtyOption.name}}</p>
+
+        <div class="flex-row pricesContainer">
+          @for (price of specialtyOption.bookingPrices; track price.duration) {
+            <div class="flex-row priceContainer">
+              <p class="durationContainer">
+                {{ price.duration }} Mins
+              </p>
+              <p class="priceDivider">|</p>
+              <p class="priceText">${{price.price}}</p>
+            </div>
+          }
+        </div>
+      </div>
+
+      <button class="cmoBtn bookNowBtn">Book Now</button>
+    </div>
+  }
+
+
+
+<!--  <div class="bookingBanner">-->
+
+<!--    <p class="bookingOptions bannerText">Online booking coming soon!<br/>If you would like to schedule an appointment, please call (402) XXX-XXXX</p>-->
+<!--  </div>-->
+<!--  <div class="flex-column bookingSection">-->
+<!--    <p class="bookingHeader">Standard Service Prices</p>-->
+<!--    <p class="bookingOptions">Swedish Massage, Deep Tissue, Hot Stone, Shiatsu, Sports</p>-->
+<!--    <div class="flex-column pricesContainer">-->
+<!--      @for (price of _bookingPrices; track price.price) {-->
+<!--        <div class="flex-row priceContainer">-->
+<!--          <p class="priceText">{{price.duration}} minutes</p>-->
+<!--          <p class="priceText dotFiller">.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  </p>-->
+<!--          <p class="priceText">${{price.price}}.00</p>-->
+<!--        </div>-->
+<!--      }-->
+<!--    </div>-->
+<!--  </div>-->
+
+<!--  <div class="flex-column bookingSection">-->
+<!--    <p class="bookingHeader">Specialty Service Prices</p>-->
+<!--    <div class="flex-column pricesContainer">-->
+<!--      @for (option of _specialtyOptions; track option.name) {-->
+<!--        <div class="flex-column priceAndOptionContainer">-->
+<!--          <p class="bookingOptions">{{option.name}}</p>-->
+<!--          @for (price of option.bookingPrices; track price.price) {-->
+<!--            <div class="flex-row priceContainer">-->
+<!--              <p class="priceText">{{price.duration}} minutes</p>-->
+<!--              <p class="priceText dotFiller">.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  </p>-->
+<!--              <p class="priceText">${{price.price}}.00</p>-->
+<!--            </div>-->
+<!--          }-->
+<!--        </div>-->
+<!--      }-->
+<!--    </div>-->
+<!--  </div>-->
+</div>

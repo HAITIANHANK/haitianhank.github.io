@@ -1,0 +1,133 @@
+//@import "/styles";
+
+.container {
+  //background: #eff1f5;
+}
+
+.homeHeaderContainer {
+  justify-content: space-between;
+  padding: 2rem;
+  position: relative;
+}
+
+.bannerContainer {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.bannerGradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, transparent 60%, #FFF 95%);
+}
+
+.bannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.welcomeContainer {
+  gap: .4rem;
+  max-width: 75rem;
+  z-index: 2;
+}
+
+.divider {
+  height: .3rem;
+  width: 100%;
+  background: #073874;
+  margin: .5rem 0;
+}
+
+.welcomeText {
+  font-weight: 700;
+  color: #073874;
+  font-size: 5rem;
+}
+
+.sectionSubheader {
+  font-weight: 500;
+  color: #073874;
+  font-size: 3rem;
+}
+
+.sectionSubText {
+  color: #073874;
+  font-size: 1.8rem;
+
+  &.inverse {
+    padding-left: 3rem;
+  }
+}
+
+.cmoBtn {
+  margin-top: 1.2rem;
+  width: 25rem;
+}
+
+.businessInfoContainer {
+  background: #073874;
+  padding: 2rem;
+  justify-content: space-between;
+}
+
+.businessInfo {
+  gap: 1.8rem;
+  justify-content: center;
+}
+
+.inverse {
+  color: #FFF;
+}
+
+.googleMap {
+  height: 30rem;
+  width: 40rem;
+  border: #91a7d1 .3rem solid;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.serviceSection {
+  align-items: center;
+}
+
+.serviceOptions {
+  max-width: 120rem;
+  width: 80%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.serviceOption {
+  align-items: center;
+  gap: .5rem;
+  cursor: pointer;
+
+  &:hover {
+    filter: brightness(105%) drop-shadow(1rem 1rem 1rem gray);
+  }
+}
+
+.serviceImg {
+  width: 20rem;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.servicesSubText {
+  font-size: 1.4rem;
+  text-align: center;
+  color: #073874;
+  margin-bottom: 2rem;
+}

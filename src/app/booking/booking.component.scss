@@ -1,0 +1,90 @@
+.container {
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 86rem;
+  margin: 0 auto;
+}
+
+.headerAndDisclaimerContainer {
+  gap: .6rem;
+  align-items: center;
+}
+
+.servicesHeader {
+  font-size: 3rem;
+  color: #073874;
+}
+
+.servicesDisclaimer {
+  font-size: 1.6rem;
+  color: #073874;
+  text-align: center;
+}
+
+.bookNowBtn {
+  display: none;
+}
+
+.serviceAndPricingContainer {
+  background-color: #fff;
+  border-radius: 0.8rem;
+  overflow: hidden;
+  padding: 2rem;
+  box-shadow: 0 .1rem 0 #C4C4C4;
+  min-width: calc(100% - 4rem);
+  cursor: pointer;
+  margin: 0 2rem;
+  justify-content: space-between;
+  align-items: center;
+
+  &:hover {
+    box-shadow: 0 .2rem .1rem #C4C4C4;
+
+    .bookNowBtn {
+      display: block;
+    }
+  }
+}
+
+.serviceContainer {
+  gap: .4rem;
+}
+
+.serviceName {
+  font-size: 2rem;
+}
+
+.serviceSubname {
+  font-size: 1.6rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pricesContainer {
+  gap: 1.2rem;
+  align-items: baseline;
+}
+
+.priceContainer {
+  gap: .6rem;
+  align-items: baseline;
+}
+
+.durationContainer {
+  border-radius: 1rem;
+  padding: .3rem .7rem;;
+  font-size: 1.2rem;
+  overflow: hidden;
+  background-color: #073874;
+  color: #fff;
+}
+
+.priceDivider {
+  font-size: 1.6rem;
+}
+
+.priceText {
+  font-size: 1.6rem;
+}
